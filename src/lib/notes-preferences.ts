@@ -36,6 +36,7 @@ export const NOTES_LANGUAGES = [
   "Ukrainian",
   "Arabic",
   "Hindi",
+  "Urdu",
   "Japanese",
   "Korean",
   "Chinese (Simplified)",
